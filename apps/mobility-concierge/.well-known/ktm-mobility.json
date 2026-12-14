@@ -1,0 +1,18 @@
+{
+  "protocol": "ktm-mobility-link/v1",
+  "exports": [
+    {
+      "network": "mobility_concierge",
+      "front_man": "mobility_coordinator",
+      "aliases": [
+        "mobility_concierge",
+        "mobility_coordinator"
+      ],
+      "url": "mobility_concierge"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

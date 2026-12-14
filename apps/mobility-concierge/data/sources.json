@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "sajha-short-routes",
+      "title": "Short Routes",
+      "publisher": "Sajha Yatayat",
+      "url": "https://sajhayatayat.com.np/short-routes/",
+      "source_date": null,
+      "retrieved_date": "2026-12-13",
+      "authority_level": "official_operator",
+      "scope": "Official route names and published stop order for the eight short routes in this catalog.",
+      "supports": [
+        "Published route names and stop order for the eight short routes."
+      ],
+      "notes": "The reviewed page did not expose a Last-Modified date. The retrieved date is recorded instead. The page is treated as the route source of truth."
+    },
+    {
+      "id": "ntb-heritage-fees",
+      "title": "Heritage Site Entry Fees",
+      "publisher": "Nepal Tourism Board",
+      "url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+      "source_date": null,
+      "retrieved_date": "2026-12-13",
+      "authority_level": "government_aggregator",
+      "scope": "Reported heritage-site entry amounts for Kathmandu Valley monuments, including Kathmandu Durbar Square, Patan Durbar Square, Bhaktapur Durbar Square, Swayambhu, Boudha, Pashupati and Changunarayan.",
+      "supports": [
+        "Reported heritage-site entry amounts for the seven destinations.",
+        "Patan museum-only scope for Nepalese fees."
+      ],
+      "notes": "An aggregate government source. It is recorded as reported, not independently verified at each ticket counter. Its Bhaktapur foreign amount conflicts with the official Bhaktapur page."
+    },
+    {
+      "id": "patan-museum-fees",
+      "title": "Patan Museum Entrance Fee",
+      "publisher": "Patan Museum",
+      "url": "https://patanmuseum.gov.np/content/36/2020/61667565",
+      "source_date": "2025-09-18",
+      "retrieved_date": "2026-12-13",
+      "authority_level": "official_site",
+      "scope": "Patan Museum one-door entrance fee structure effective 17 September 2025.",
+      "supports": [
+        "Patan Museum one-door entrance fees effective 17 September 2025."
+      ],
+      "notes": "The page states the new fee structure was effective from 17 September 2025. The newer navigation page says 'Coming Soon'; this record uses the published fee page. Kept separate from the Nepal Tourism Board combined Patan Durbar Square ticket."
+    },
+    {
+      "id": "bhaktapur-entry-fee",
+      "title": "Bhaktapur Durbar Square Tourist Entry Fee",
+      "publisher": "Bhaktapur Municipality",
+      "url": "https://infobhaktapur.com/information/tourist-entry-fee/",
+      "source_date": "2025-07-17",
+      "retrieved_date": "2026-12-13",
+      "authority_level": "municipal_government",
+      "scope": "Official Bhaktapur entry fee, extension rules and multiple-entry pass information.",
+      "supports": [
+        "Bhaktapur entry amount effective 17 July 2025.",
+        "Seven-day extension and multiple-entry pass rules."
+      ],
+      "notes": "The page states the entry fee was adjusted from 17 July 2025. Its foreign amount conflicts with Nepal Tourism Board."
+    },
+    {
+      "id": "pashupati-official",
+      "title": "Pashupati Area Visitor Information",
+      "publisher": "Pashupati Area Development Trust",
+      "url": "https://pashupati.gov.np/",
+      "source_date": null,
+      "retrieved_date": "2026-12-13",
+      "authority_level": "official_site",
+      "scope": "Visitor rules, main-sanctum access, ghat access and separate puja rates.",
+      "supports": [
+        "PADT visitor rules and main-sanctum access.",
+        "Separate puja rates."
+      ],
+      "notes": "Official PADT site. Reviewed pages confirm visitor rules and separate puja rates but show no matching entry-fee table; no fee amount is attributed to this source."
+    },
+    {
+      "id": "changu-entry-fee-report",
+      "title": "Changunarayan Temple welcomes more than 31,000 tourists",
+      "publisher": "Rastriya Samachar Samiti (RSS) via OnlineKhabar English",
+      "url": "https://english.onlinekhabar.com/changunarayan-temple-welcomes-more-than-31000-tourists.html",
+      "source_date": "2025-07-31",
+      "retrieved_date": "2026-12-13",
+      "authority_level": "secondary_reporting",
+      "scope": "Secondary 2025 report of Changunarayan entry amounts and visitor revenue.",
+      "supports": [
+        "Secondary 2025 report of Changu Narayan foreign NPR 400 and SAARC NPR 300 amounts."
+      ],
+      "notes": "The report attributes the amounts to the Chief of the Changunarayan Tourism Centre and the Mayor. It is secondary reporting, not an official municipal fee page. It does not state Chinese or Nepali rates."
+    },
+    {
+      "id": "unesco-kathmandu-valley",
+      "title": "Kathmandu Valley",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/121",
+      "source_date": null,
+      "retrieved_date": "2026-12-13",
+      "authority_level": "international_heritage_body",
+      "scope": "UNESCO World Heritage property context for the seven monument zones represented by the destinations.",
+      "supports": [
+        "UNESCO World Heritage context for the seven monument zones."
+      ],
+      "notes": "Used for heritage-property context only, not for fees or route facts."
+    }
+  ]
+}

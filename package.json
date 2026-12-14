@@ -1,0 +1,18 @@
+{
+  "name": "kathmandu-mobility-concierge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static, source-linked Kathmandu Valley route and heritage-destination reference.",
+  "scripts": {
+    "data:build": "node apps/mobility-concierge/scripts/generate_catalog.mjs",
+    "data:check": "node apps/mobility-concierge/scripts/generate_catalog.mjs --check",
+    "build:network": "node shared/upstream/agentify-website/scripts/build_network.mjs apps/mobility-concierge/mobility_concierge.hocon --manifest apps/mobility-concierge/agent-manifest.json --runtime apps/mobility-concierge/runtime",
+    "build:network:check": "node shared/upstream/agentify-website/scripts/build_network.mjs apps/mobility-concierge/mobility_concierge.hocon --manifest apps/mobility-concierge/agent-manifest.json --runtime apps/mobility-concierge/runtime --check",
+    "test": "node --test tests/main-network/*.test.mjs tests/security/*.test.mjs",
+    "check": "npm run data:check && npm run build:network:check && npm test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

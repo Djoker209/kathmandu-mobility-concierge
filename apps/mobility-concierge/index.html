@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Kathmandu Mobility Concierge</title>
+  <meta name="description" content="Curated Kathmandu Valley route and heritage destination information with source-linked fees.">
+  <link rel="stylesheet" href="styles/site.css">
+  <script type="module" src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Kathmandu Mobility Concierge</a>
+      <nav aria-label="Main navigation">
+        <a href="routes/index.html">Routes</a>
+        <a href="destinations/index.html">Destinations</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+<section class="hero">
+  <h1>Kathmandu Valley routes and heritage places</h1>
+  <p>Search the eight published Sajha short routes and seven curated heritage destinations. The full directory is readable without JavaScript.</p>
+  <p class="note">Route listings show published stop order only. They do not establish schedules, fares, travel times, live tracking or confirmed transfers.</p>
+</section>
+<section>
+  <h2>Route search</h2>
+  <p class="note">The forms below are enhanced with JavaScript. The directory beneath them works without it.</p>
+  <div class="forms">
+    <form data-route-stop-form>
+      <label>Find a stop <input name="stop" autocomplete="off" placeholder="e.g. Ratnapark"></label>
+      <button type="submit">Find stop</button>
+    </form>
+    <form data-route-compare-form>
+      <label>Origin <input name="origin" autocomplete="off" placeholder="e.g. Ratnapark"></label>
+      <label>Destination <input name="destination" autocomplete="off" placeholder="e.g. Tribhuvan International Airport"></label>
+      <button type="submit">Compare</button>
+    </form>
+  </div>
+  <div data-route-results aria-live="polite"></div>
+</section>
+<section>
+  <h2>Destination search</h2>
+  <form data-destination-form>
+    <label>Name or keyword <input name="query" autocomplete="off" placeholder="e.g. museum"></label>
+    <label>Area <input name="area" autocomplete="off" placeholder="e.g. Lalitpur"></label>
+    <label>Theme <input name="theme" autocomplete="off" placeholder="e.g. buddhist"></label>
+    <button type="submit">Search destinations</button>
+  </form>
+  <div data-destination-results aria-live="polite"></div>
+</section>
+<section>
+  <h2>Route directory</h2>
+  <article class="card" data-route-id="r1">
+  <h2><a href="routes/r1.html">Lagankhel - Gongabu Buspark</a></h2>
+  <p class="meta">19 published stops</p>
+  <ol class="stops">
+    <li>Lagankhel</li>
+    <li>Kumari Pati</li>
+    <li>Jawalakhel</li>
+    <li>Pulchowk</li>
+    <li>Harihar Bhawan</li>
+    <li>Kupandol</li>
+    <li>Tripureshwor</li>
+    <li>NAC</li>
+    <li>Jamal</li>
+    <li>Lainchaur</li>
+    <li>Lazimpat</li>
+    <li>Panipokhari</li>
+    <li>President&#39;s Residence</li>
+    <li>Teaching Hospital</li>
+    <li>Narayan Gopal Chowk</li>
+    <li>Basundhara</li>
+    <li>Samakhusi</li>
+    <li>Gongabu</li>
+    <li>Gongabu Bus Park</li>
+  </ol>
+  
+</article>
+<article class="card" data-route-id="r2">
+  <h2><a href="routes/r2.html">Lagankhel - Budanilkantha</a></h2>
+  <p class="meta">23 published stops</p>
+  <ol class="stops">
+    <li>Lagankhel</li>
+    <li>Kumaripati</li>
+    <li>Jawalakhel</li>
+    <li>Pulchowk</li>
+    <li>Harihar Bhawan</li>
+    <li>Kupandol</li>
+    <li>Tripureshwor</li>
+    <li>NAC</li>
+    <li>Jamal</li>
+    <li>Lainchaur</li>
+    <li>Lazimpat</li>
+    <li>Panipokhari</li>
+    <li>President&#39;s Residence</li>
+    <li>Teaching Hospital</li>
+    <li>Narayan Gopal Chowk</li>
+    <li>Gangalal Hospital</li>
+    <li>Neuro Hospital</li>
+    <li>Golfutar</li>
+    <li>Telecom Chowk</li>
+    <li>Hattigauda</li>
+    <li>Chapali</li>
+    <li>Deuba Chowk</li>
+    <li>Budhanilkantha</li>
+  </ol>
+  
+</article>
+<article class="card" data-route-id="r3">
+  <h2><a href="routes/r3.html">Godawari - Ratnapark</a></h2>
+  <p class="meta">17 published stops</p>
+  <ol class="stops">
+    <li>Godawari</li>
+    <li>Taukhel</li>
+    <li>Handegaun</li>
+    <li>Badegaun</li>
+    <li>Harisiddhi</li>
+    <li>Hattiban</li>
+    <li>Khumaltar</li>
+    <li>Satdobato</li>
+    <li>Lagankhel</li>
+    <li>Kumaripati</li>
+    <li>Jawalakhel</li>
+    <li>Pulchowk</li>
+    <li>Harihar Bhawan</li>
+    <li>Kupandol</li>
+    <li>Tripureshwor</li>
+    <li>NAC</li>
+    <li>Ratnapark</li>
+  </ol>
+  
+</article>
+<article class="card" data-route-id="r4">
+  <h2><a href="routes/r4.html">Lamatar - Ratnapark</a></h2>
+  <p class="meta">22 published stops</p>
+  <ol class="stops">
+    <li>Lamatar</li>
+    <li>Dungin</li>
+    <li>Lubhu</li>
+    <li>School Chowk</li>
+    <li>Sanagaun</li>
+    <li>Kamalpokhari</li>
+    <li>Imadol Krishna Mandir</li>
+    <li>Ratamakai Chowk</li>
+    <li>Kist Hospital</li>
+    <li>Gwarko</li>
+    <li>Satdobato</li>
+    <li>Lagankhel</li>
+    <li>Jawalakhel</li>
+    <li>Pulchowk</li>
+    <li>Harihar Bhawan</li>
+    <li>Kupandol</li>
+    <li>Tripureshwor</li>
+    <li>NAC</li>
+    <li>Jamal</li>
+    <li>Lazimpat</li>
+    <li>Lainchaur</li>
+    <li>Ratnapark</li>
+  </ol>
+  
+</article>
+<article class="card" data-route-id="r5">
+  <h2><a href="routes/r5.html">Thankot - Tribhuvan International Airport</a></h2>
+  <p class="meta">22 published stops</p>
+  <ol class="stops">
+    <li>Thankot</li>
+    <li>Tribhuvan Park</li>
+    <li>Checkpost</li>
+    <li>Satungal</li>
+    <li>Naikap</li>
+    <li>Dui Adda</li>
+    <li>Kalanki</li>
+    <li>Kalanki Mandir</li>
+    <li>Ravibhawan</li>
+    <li>Saltimod</li>
+    <li>Kalimati</li>
+    <li>Tek</li>
+    <li>Vipreshwar</li>
+    <li>N.A.Bh</li>
+    <li>Ratnapark</li>
+    <li>Singha Durbar</li>
+    <li>Maitighar</li>
+    <li>Bijuli Bazar</li>
+    <li>Naya Baneshwar</li>
+    <li>Tinkun</li>
+    <li>Sinamangal</li>
+    <li>Tribhuvan International Airport</li>
+  </ol>
+  
+</article>
+<article class="card" data-route-id="r6">
+  <h2><a href="routes/r6.html">Thankot - Budhanilkantha</a></h2>
+  <p class="meta">21 published stops</p>
+  <ol class="stops">
+    <li>Thankot</li>
+    <li>Tribhuvan Park</li>
+    <li>Checkpost</li>
+    <li>Satungal</li>
+    <li>Naikap</li>
+    <li>Kalanki</li>
+    <li>Bafal</li>
+    <li>Sitapaila</li>
+    <li>Swayambhu</li>
+    <li>Banashthali</li>
+    <li>Balaju</li>
+    <li>Gokarna Bus Park</li>
+    <li>Samakhusi</li>
+    <li>Basundhara</li>
+    <li>Narayan Gopal Chowk</li>
+    <li>Gangalal Hospital</li>
+    <li>Neuro Hospital</li>
+    <li>Golfutar</li>
+    <li>Hattigauda</li>
+    <li>Deuba Chowk</li>
+    <li>Budhanilkantha</li>
+  </ol>
+  
+</article>
+<article class="card" data-route-id="r7">
+  <h2><a href="routes/r7.html">Lele - Jamal</a></h2>
+  <p class="meta">18 published stops</p>
+  <ol class="stops">
+    <li>Lele</li>
+    <li>Tikabhairav</li>
+    <li>Takhal</li>
+    <li>Pyanggaun</li>
+    <li>Thecho</li>
+    <li>Sunakothi</li>
+    <li>Dholahiti</li>
+    <li>Khumaltar</li>
+    <li>Chapagaun Dobato</li>
+    <li>Lagankhel</li>
+    <li>Kumaripati</li>
+    <li>Jawalakhel</li>
+    <li>Pulchowk</li>
+    <li>Harihar Bhawan</li>
+    <li>Kupandol</li>
+    <li>Tripureshwor</li>
+    <li>NAC</li>
+    <li>Jamal</li>
+  </ol>
+  
+</article>
+<article class="card" data-route-id="r8">
+  <h2><a href="routes/r8.html">Bungamati - Jamal</a></h2>
+  <p class="meta">13 published stops</p>
+  <ol class="stops">
+    <li>Bungamati</li>
+    <li>Bhaisepati</li>
+    <li>Nakkhu</li>
+    <li>Ekantakuna</li>
+    <li>Lagankhel</li>
+    <li>Jawalakhel</li>
+    <li>Pulchowk</li>
+    <li>Kupandol</li>
+    <li>Thapathali</li>
+    <li>Singha Durbar</li>
+    <li>Bhadrakali</li>
+    <li>NAC</li>
+    <li>Jamal</li>
+  </ol>
+  <p class="note">Return via the same route.</p>
+</article>
+</section>
+<section>
+  <h2>Destination directory</h2>
+  <article class="card" data-destination-id="kathmandu-durbar-square">
+  <h2><a href="destinations/kathmandu-durbar-square.html">Kathmandu Durbar Square</a></h2>
+  <p class="meta">Kathmandu · unesco, heritage, square, museum</p>
+  <p>The historic royal square at Hanuman Dhoka in Kathmandu, part of the UNESCO Kathmandu Valley World Heritage property.</p>
+  <p class="meta">Kathmandu Durbar Square including Tribhuvan Museum: Reported by the source</p>
+</article>
+<article class="card" data-destination-id="patan-durbar-square">
+  <h2><a href="destinations/patan-durbar-square.html">Patan Durbar Square</a></h2>
+  <p class="meta">Lalitpur · unesco, heritage, square, museum</p>
+  <p>The historic royal square in Lalitpur, part of the UNESCO Kathmandu Valley World Heritage property. Patan Museum is recorded separately.</p>
+  <p class="meta">Patan Durbar Square including Patan Museum: Combined ticket including the museum<br>Patan Museum: Source-listed</p>
+</article>
+<article class="card" data-destination-id="bhaktapur-durbar-square">
+  <h2><a href="destinations/bhaktapur-durbar-square.html">Bhaktapur Durbar Square</a></h2>
+  <p class="meta">Bhaktapur · unesco, heritage, square</p>
+  <p>The historic city square in Bhaktapur, part of the UNESCO Kathmandu Valley World Heritage property.</p>
+  <p class="meta">Cultural City Bhaktapur: Sources conflict</p>
+</article>
+<article class="card" data-destination-id="swayambhunath">
+  <h2><a href="destinations/swayambhunath.html">Swayambhunath</a></h2>
+  <p class="meta">Kathmandu · unesco, heritage, buddhist, stupa</p>
+  <p>The Buddhist stupa and temple complex, part of the UNESCO Kathmandu Valley World Heritage property.</p>
+  <p class="meta">Swayambhu Stupa: Reported by the source</p>
+</article>
+<article class="card" data-destination-id="boudhanath">
+  <h2><a href="destinations/boudhanath.html">Boudhanath</a></h2>
+  <p class="meta">Kathmandu · unesco, heritage, buddhist, stupa</p>
+  <p>The large Buddhist stupa and surrounding area, part of the UNESCO Kathmandu Valley World Heritage property.</p>
+  <p class="meta">Boudha Stupa: Reported by the source</p>
+</article>
+<article class="card" data-destination-id="pashupatinath">
+  <h2><a href="destinations/pashupatinath.html">Pashupatinath</a></h2>
+  <p class="meta">Kathmandu · unesco, heritage, hindu, temple</p>
+  <p>The Hindu temple complex and ghats on the Bagmati river, part of the UNESCO Kathmandu Valley World Heritage property.</p>
+  <p class="meta">Pashupatinath Temple: Reported by the source</p>
+</article>
+<article class="card" data-destination-id="changu-narayan">
+  <h2><a href="destinations/changu-narayan.html">Changu Narayan</a></h2>
+  <p class="meta">Bhaktapur · unesco, heritage, hindu, temple</p>
+  <p>The historic Hindu temple complex at Changu Narayan in Bhaktapur district, part of the UNESCO Kathmandu Valley World Heritage property.</p>
+  <p class="meta">Changunarayan Temple: Sources conflict</p>
+</article>
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Static reference release. Route order is not a timetable. Fees are reported from cited sources and may change.</p>
+      <p>No AI inference, booking, payment or live tracking is enabled.</p>
+    </div>
+  </footer>
+</body>
+</html>

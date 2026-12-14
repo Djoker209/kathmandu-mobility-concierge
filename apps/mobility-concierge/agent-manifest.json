@@ -1,0 +1,78 @@
+{
+  "brand": "Kathmandu Mobility Concierge",
+  "networks": [
+    {
+      "name": "mobility_concierge",
+      "front_man": "mobility_coordinator",
+      "hocon": "./mobility_concierge.network.json",
+      "description": "Static, source-linked route and heritage-destination reference for the Kathmandu Valley.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Which published route lists Ratnapark before Tribhuvan International Airport?",
+        "Does one published route connect Patan Durbar Square and Boudhanath?",
+        "What entry fees are recorded for Bhaktapur Durbar Square?",
+        "Can you book a ticket or confirm a transfer?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": true,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local page actions only."
+  },
+  "agent_mcp": {
+    "protocol": "ktm-mobility-agent-mcp/v1",
+    "network": "mobility_concierge",
+    "front_man": "mobility_coordinator",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0b6257"
+  },
+  "linking": {
+    "protocol": "ktm-mobility-link/v1",
+    "exports": [
+      {
+        "network": "mobility_concierge",
+        "front_man": "mobility_coordinator",
+        "aliases": [
+          "mobility_concierge",
+          "mobility_coordinator"
+        ],
+        "url": "mobility_concierge"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": true,
+    "direct_byok": false,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "search_routes",
+      "search_destinations",
+      "get_route_details",
+      "get_destination_details"
+    ]
+  }
+}

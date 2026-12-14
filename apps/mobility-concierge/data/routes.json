@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "source_id": "sajha-short-routes",
+  "retrieved_date": "2026-12-13",
+  "stop_aliases": {
+    "Budhanilkantha": [
+      "Budanilkantha"
+    ],
+    "Kumari Pati": [
+      "Kumaripati"
+    ],
+    "Kumaripati": [
+      "Kumari Pati"
+    ],
+    "Gongabu Bus Park": [
+      "Gongabu Buspark"
+    ],
+    "President's Residence": [
+      "President's Residence",
+      "Presidents Residence"
+    ],
+    "Ratnapark": [
+      "Ratna Park"
+    ],
+    "Tribhuvan International Airport": [
+      "TIA",
+      "Tribhuvan Airport"
+    ]
+  },
+  "routes": [
+    {
+      "id": "r1",
+      "name": "Lagankhel - Gongabu Buspark",
+      "source_label": "Route 1: Lagankhel - Gongabu Buspark",
+      "stop_count": 19,
+      "stops": [
+        "Lagankhel",
+        "Kumari Pati",
+        "Jawalakhel",
+        "Pulchowk",
+        "Harihar Bhawan",
+        "Kupandol",
+        "Tripureshwor",
+        "NAC",
+        "Jamal",
+        "Lainchaur",
+        "Lazimpat",
+        "Panipokhari",
+        "President's Residence",
+        "Teaching Hospital",
+        "Narayan Gopal Chowk",
+        "Basundhara",
+        "Samakhusi",
+        "Gongabu",
+        "Gongabu Bus Park"
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "Lagankhel - Budanilkantha",
+      "source_label": "Route 2: Lagankhel - Budanilkantha",
+      "stop_count": 23,
+      "stops": [
+        "Lagankhel",
+        "Kumaripati",
+        "Jawalakhel",
+        "Pulchowk",
+        "Harihar Bhawan",
+        "Kupandol",
+        "Tripureshwor",
+        "NAC",
+        "Jamal",
+        "Lainchaur",
+        "Lazimpat",
+        "Panipokhari",
+        "President's Residence",
+        "Teaching Hospital",
+        "Narayan Gopal Chowk",
+        "Gangalal Hospital",
+        "Neuro Hospital",
+        "Golfutar",
+        "Telecom Chowk",
+        "Hattigauda",
+        "Chapali",
+        "Deuba Chowk",
+        "Budhanilkantha"
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "Godawari - Ratnapark",
+      "source_label": "Route 3: Godawari - Ratnapark",
+      "stop_count": 17,
+      "stops": [
+        "Godawari",
+        "Taukhel",
+        "Handegaun",
+        "Badegaun",
+        "Harisiddhi",
+        "Hattiban",
+        "Khumaltar",
+        "Satdobato",
+        "Lagankhel",
+        "Kumaripati",
+        "Jawalakhel",
+        "Pulchowk",
+        "Harihar Bhawan",
+        "Kupandol",
+        "Tripureshwor",
+        "NAC",
+        "Ratnapark"
+      ]
+    },
+    {
+      "id": "r4",
+      "name": "Lamatar - Ratnapark",
+      "source_label": "Route 4: Lamatar - Ratnapark",
+      "stop_count": 22,
+      "stops": [
+        "Lamatar",
+        "Dungin",
+        "Lubhu",
+        "School Chowk",
+        "Sanagaun",
+        "Kamalpokhari",
+        "Imadol Krishna Mandir",
+        "Ratamakai Chowk",
+        "Kist Hospital",
+        "Gwarko",
+        "Satdobato",
+        "Lagankhel",
+        "Jawalakhel",
+        "Pulchowk",
+        "Harihar Bhawan",
+        "Kupandol",
+        "Tripureshwor",
+        "NAC",
+        "Jamal",
+        "Lazimpat",
+        "Lainchaur",
+        "Ratnapark"
+      ]
+    },
+    {
+      "id": "r5",
+      "name": "Thankot - Tribhuvan International Airport",
+      "source_label": "Route 5: Thankot - Tribhuvan International Airport",
+      "stop_count": 22,
+      "stops": [
+        "Thankot",
+        "Tribhuvan Park",
+        "Checkpost",
+        "Satungal",
+        "Naikap",
+        "Dui Adda",
+        "Kalanki",
+        "Kalanki Mandir",
+        "Ravibhawan",
+        "Saltimod",
+        "Kalimati",
+        "Tek",
+        "Vipreshwar",
+        "N.A.Bh",
+        "Ratnapark",
+        "Singha Durbar",
+        "Maitighar",
+        "Bijuli Bazar",
+        "Naya Baneshwar",
+        "Tinkun",
+        "Sinamangal",
+        "Tribhuvan International Airport"
+      ]
+    },
+    {
+      "id": "r6",
+      "name": "Thankot - Budhanilkantha",
+      "source_label": "Route 6: Thankot - Budhanilkantha",
+      "stop_count": 21,
+      "stops": [
+        "Thankot",
+        "Tribhuvan Park",
+        "Checkpost",
+        "Satungal",
+        "Naikap",
+        "Kalanki",
+        "Bafal",
+        "Sitapaila",
+        "Swayambhu",
+        "Banashthali",
+        "Balaju",
+        "Gokarna Bus Park",
+        "Samakhusi",
+        "Basundhara",
+        "Narayan Gopal Chowk",
+        "Gangalal Hospital",
+        "Neuro Hospital",
+        "Golfutar",
+        "Hattigauda",
+        "Deuba Chowk",
+        "Budhanilkantha"
+      ]
+    },
+    {
+      "id": "r7",
+      "name": "Lele - Jamal",
+      "source_label": "Route 7: Lele - Jamal",
+      "stop_count": 18,
+      "stops": [
+        "Lele",
+        "Tikabhairav",
+        "Takhal",
+        "Pyanggaun",
+        "Thecho",
+        "Sunakothi",
+        "Dholahiti",
+        "Khumaltar",
+        "Chapagaun Dobato",
+        "Lagankhel",
+        "Kumaripati",
+        "Jawalakhel",
+        "Pulchowk",
+        "Harihar Bhawan",
+        "Kupandol",
+        "Tripureshwor",
+        "NAC",
+        "Jamal"
+      ]
+    },
+    {
+      "id": "r8",
+      "name": "Bungamati - Jamal",
+      "source_label": "Route 8: Bungamati - Jamal",
+      "stop_count": 13,
+      "return_note": "Return via the same route",
+      "notes": "The official page repeats Bungamati in the route heading and again as the first stop. The canonical stop list records the first bullet once.",
+      "stops": [
+        "Bungamati",
+        "Bhaisepati",
+        "Nakkhu",
+        "Ekantakuna",
+        "Lagankhel",
+        "Jawalakhel",
+        "Pulchowk",
+        "Kupandol",
+        "Thapathali",
+        "Singha Durbar",
+        "Bhadrakali",
+        "NAC",
+        "Jamal"
+      ]
+    }
+  ]
+}

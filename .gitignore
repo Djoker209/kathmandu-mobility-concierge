@@ -1,0 +1,41 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+key.env
+*.key
+*.pem
+*.p12
+*.pfx
+.netrc
+.npmrc
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Logs, temporary files and local test output
+*.log
+*.jsonl
+*.tmp
+*.swp
+tests/linking/out/
+
+# Operating system and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Python environments and caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local databases and caches
+*.sqlite
+*.sqlite3
+*.db
+.cache/
